@@ -1,4 +1,5 @@
 const swaggerJsdoc = require('swagger-jsdoc');
+const path = require('path');
 
 const options = {
   definition: {
@@ -33,7 +34,8 @@ const options = {
       },
     ],
   },
-  apis: ['./routes/*.js'], 
+  // Use absolute paths so this works whether you run from repo root or /backend
+  apis: [path.join(__dirname, '../routes/*.js')],
 };
 const swaggerSpec = swaggerJsdoc(options);
 
