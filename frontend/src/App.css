@@ -1,0 +1,14 @@
+#root {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+/* App.jsx uses inline margin: '50px auto' on the top-level container.
+   Neutralize it so the content is truly centered vertically and horizontally. */
+#root > div {
+  margin: 0 !important;
+}
